@@ -1,0 +1,9 @@
+from,to,distance_km
+Depot,checkpoint_A,40
+Depot,checkpoint_B,55
+checkpoint_A,Base_A,35
+checkpoint_A,checkpoint_B,30
+checkpoint_B,Base_B,45
+checkpoint_A,Base_B,70
+checkpoint_B,Base_C,60
+Base_B,Base_C,40

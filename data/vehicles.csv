@@ -1,0 +1,4 @@
+vehicle_id,capacity_kg,speed_kmph
+V01,1200,50
+V02,800,60
+V03,500,55

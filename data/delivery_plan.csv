@@ -1,0 +1,2 @@
+vehicle_id,load_kg,stops,route,distance_km,time_hr
+V01,1094,"Base_A, Base_C, Base_B",Depot > Base_A > Base_B > Base_C,220,4.4

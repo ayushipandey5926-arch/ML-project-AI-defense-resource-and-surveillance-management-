@@ -1,0 +1,10 @@
+item,location,current_stock,pred_7d_demand,days_remaining,lead_time,shortage_risk
+Fuel,Base_A,2745.0,848.0,22.7,3,LOW
+Fuel,Base_B,233.0,589.0,2.8,3,HIGH
+Fuel,Base_C,1012.0,340.0,20.8,3,LOW
+Medical,Base_A,42.0,169.0,1.7,5,HIGH
+Medical,Base_B,383.0,119.0,22.5,5,LOW
+Medical,Base_C,26.0,67.0,2.7,5,HIGH
+Ration,Base_A,1307.0,429.0,21.3,2,LOW
+Ration,Base_B,944.0,291.0,22.7,2,LOW
+Ration,Base_C,554.0,169.0,22.9,2,LOW
